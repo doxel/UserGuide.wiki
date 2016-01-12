@@ -8,4 +8,5 @@ It is also to serve as a place where people can share their technical expertise 
 1. [Getting Started](Getting-Started)
 2. [Capturing](Capturing)
 3. [Uploading](Uploading)
-4. [Equipment](Equipment)
+4. [Supported image formats](Supported image formats)
+5. [Equipment](Equipment)
