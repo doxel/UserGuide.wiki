@@ -1,6 +1,8 @@
 ## What to capture
+Capture any objects you want DOXEL to reconstruct in 3D, but bear in mind two things: (1) the best results depend on how varied the angles of capture are (so you need to be able to move around the object to capture all its faces), (2) there are exceptions to what can be captured.
 
 ## What not to capture
+The exceptions of things not to capture are human faces and any objects revealing personal identification, such as license plates on vehicles. It is also not recommended to try and capture an object so big that only a portion of its faces can be photographed as the DOXEL solver will only be able to partially represent it.
 
 ## Capturing equipment
 Basically any action camera, smart-phone or tablet camera can do the job. Our service is compatible with a large amount of general propose and professional cameras. For more information please take a look at the [Equipment](Equipment) page
@@ -25,7 +27,10 @@ Photographing for photogrammetry requires a different approach to regular photog
 **Burst:** If light conditions are good enough not to have motion blur, you can capture in burst mode thus ensuring optimal overlap and rotation.
 
 Below is a list of methods used by our users to capture the best sequences in different environments:
-### Small objects
 
+### Small objects
+Plants, small sculptures, fruit, furniture, tableware 
 ### 360° around the object
+
 ### Big objects
+Buildings, monuments, statues, building facades 
